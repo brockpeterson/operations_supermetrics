@@ -1,0 +1,12 @@
+{"c77ebbcc-7ffc-42f4-b8ef-c63820089310": {
+   "resourceKinds": [{
+      "resourceKindKey": "VirtualMachine",
+      "adapterKindKey": "VMWARE"
+   }],
+   "modificationTime": 1796997434894,
+   "name": "Connected NICs",
+   "formula": "count(${this, attribute=net|connected, where=($value equals 'true')})",
+   "description": "",
+   "unitId": "",
+   "modifiedBy": "24a250b6-f463-4ec2-9312-6fa5229dc811"
+}}
